@@ -56,7 +56,8 @@ Datasets
 * [Quandl](https://www.quandl.com/) - Aggregate financial and economic data from multiple sources. Some data vendors sell their data via this service. Good integration with statistical software.
 * [MEDevEcon](https://sites.google.com/site/medevecon/devecondata) - Data related to development economics.
 * [Monetary Economics: Data Sources](https://sites.google.com/site/davesmant/various/data-sets-sources) - Overview of macro data sources.
-* [OFFSTATS](http://www.offstats.auckland.ac.nz/) - Links to official data sources by country and subject.
+* [OFFSTATS]
+* [FranchisorMap US Franchise FDD & SBA Dataset](https://franchisormap.com/studies) - Open CC BY 4.0 dataset of 1,989 US franchise systems from 4,280 official state FDD filings and 35,217 federal SBA 7(a)/504 loans across 282,238 outlets. Downloadable CSVs and [GitHub mirror](https://github.com/amosWeiskopf/us-franchise-fdd-sba-dataset).(http://www.offstats.auckland.ac.nz/) - Links to official data sources by country and subject.
 
 Search
 
